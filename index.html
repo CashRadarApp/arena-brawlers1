@@ -4,7 +4,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
-  <meta name="theme-color" content="#17243a">
+  <meta name="theme-color" content="#101522">
   <title>Arena Brawlers — 3D</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icon-192.png">
@@ -17,33 +17,38 @@
   <main id="game">
     <div id="arena" aria-label="Arène 3D"></div>
 
-    <div class="topbar">
+    <header class="topbar">
       <div class="brand">ARENA <b>BRAWLERS</b></div>
       <div class="stats">
         <span id="ko">K.-O. 0</span>
-        <span id="hp">❤️ 100</span>
+        <span id="hp">❤️ 3200</span>
       </div>
-    </div>
+    </header>
 
-    <div id="message" class="message">Prépare-toi au combat !</div>
+    <div id="message" class="message">SHADOW · PRÊT AU COMBAT</div>
 
     <div class="controls">
-      <div id="stick" class="stick" aria-label="Joystick de déplacement">
+      <div id="stick" class="stick">
         <div id="knob" class="knob"></div>
       </div>
+
+      <div id="camera-touch" class="camera-touch"></div>
+
       <div class="right-controls">
+        <button id="invisible" class="ability">OMBRE</button>
+        <button id="dash" class="ability">DASH</button>
         <button id="super" class="super" disabled>SUPER</button>
-        <button id="fire" class="fire">TIR</button>
+        <button id="fire" class="fire">ATTAQUE</button>
       </div>
     </div>
 
     <div id="start" class="start">
       <section class="panel">
-        <div class="eyebrow">COMBAT 3D · V0.2</div>
-        <h1>Arena<br><span>Brawlers</span></h1>
-        <p>Entre dans l'arène et deviens le champion.</p>
+        <div class="eyebrow">COMBAT 3D · SHADOW</div>
+        <h1>ARENA<br><span>BRAWLERS</span></h1>
+        <p>Incarne Shadow, l'assassin des ombres.</p>
         <button id="play">JOUER</button>
-        <small>Nouvelle version 3D en préparation</small>
+        <small>Choisis ton moment. Domine l'arène.</small>
       </section>
     </div>
   </main>
