@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Arena Brawlers",
+  "short_name": "Arena",
+  "description": "Jeu d'arène cartoon — prototype mobile",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#17243a",
+  "theme_color": "#17243a",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
