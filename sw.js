@@ -1,5 +1,6 @@
 
-const CACHE_NAME = "arena-brawlers-v02";
+
+const CACHE_NAME = "arena-brawlers-v03";
 
 const FILES_TO_CACHE = [
   "./",
