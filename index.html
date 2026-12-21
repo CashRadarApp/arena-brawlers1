@@ -1,10 +1,11 @@
+
 <!doctype html>
 <html lang="fr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
   <meta name="theme-color" content="#17243a">
-  <title>Arena Brawlers — Prototype</title>
+  <title>Arena Brawlers — 3D</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="icon-192.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -14,32 +15,46 @@
 </head>
 <body>
   <main id="game">
-    <canvas id="arena" aria-label="Arène de combat"></canvas>
+    <div id="arena" aria-label="Arène 3D"></div>
+
     <div class="topbar">
       <div class="brand">ARENA <b>BRAWLERS</b></div>
-      <div class="stats"><span id="ko">K.-O. 0</span><span id="hp">❤️ 100</span></div>
+      <div class="stats">
+        <span id="ko">K.-O. 0</span>
+        <span id="hp">❤️ 100</span>
+      </div>
     </div>
-    <div id="message" class="message">Élimine les bots !</div>
+
+    <div id="message" class="message">Prépare-toi au combat !</div>
+
     <div class="controls">
       <div id="stick" class="stick" aria-label="Joystick de déplacement">
         <div id="knob" class="knob"></div>
       </div>
       <div class="right-controls">
-        <button id="super" class="super">SUPER</button>
+        <button id="super" class="super" disabled>SUPER</button>
         <button id="fire" class="fire">TIR</button>
       </div>
     </div>
+
     <div id="start" class="start">
       <section class="panel">
-        <div class="eyebrow">PROTOYPE MOBILE · V0.1</div>
+        <div class="eyebrow">COMBAT 3D · V0.2</div>
         <h1>Arena<br><span>Brawlers</span></h1>
-        <p>Un jeu d'arène original, coloré et rapide.</p>
+        <p>Entre dans l'arène et deviens le champion.</p>
         <button id="play">JOUER</button>
-        <small>Démo locale contre des bots · Multijoueur en préparation</small>
+        <small>Nouvelle version 3D en préparation</small>
       </section>
     </div>
   </main>
-  <script src="game.js"></script>
-  <script>if ("serviceWorker" in navigator) { window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(console.error)); }</script>
+
+  <script type="module" src="game.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js").catch(console.error);
+      });
+    }
+  </script>
 </body>
 </html>
